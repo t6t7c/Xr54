@@ -18,6 +18,10 @@ fi
 ```
 
 ```sh
+wget -c -O rlcraft-server.zip "https://maven.minecraftforge.net/net/minecraftforge/forge/1.12.2-14.23.5.2864/forge-1.12.2-14.23.5.2864-installer.jar"
+```
+
+```sh
 wget -c -O rlcraft-server.zip "https://mediafilez.forgecdn.net/files/4612/990/RLCraft%20Server%20Pack%201.12.2%20-%20Release%20v2.9.3.zip"
 ```
 
