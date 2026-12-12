@@ -18,6 +18,11 @@ fi
 ```
 
 ```sh
+cd /workspaces/Xr54
+wget -c -O rlcraft-server.zip "https://mediafilez.forgecdn.net/files/4612/990/RLCraft%20Server%20Pack%201.12.2%20-%20Release%20v2.9.3.zip"
+```
+
+```sh
 java -jar forge-1.12.2-14.23.5.2864-installer.jar --installServer
 ```
 
